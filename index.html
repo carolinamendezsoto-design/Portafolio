@@ -1,0 +1,251 @@
+<!DOCTYPE html> <!-- Documento HTML5 -->
+<html lang="es"> <!-- Idioma -->
+
+<head>
+    <!-- ================= META ================= -->
+    <meta charset="UTF-8"> <!-- Soporte caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive -->
+
+    <!-- ================= TITLE ================= -->
+    <title>Carolina Méndez | Full Stack Developer</title>
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- ================= FONTS ================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- NAVBAR -->
+    <!-- ================================================= -->
+    <header class="navbar">
+
+        <h1>Carolina Méndez</h1>
+
+        <nav>
+            <a href="#about">Sobre mí</a>
+            <a href="#skills">Stack</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#api">API</a>
+            <a href="#repos">Repos</a>
+            <a href="#cv">CV</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+
+    </header>
+
+    <!-- ================================================= -->
+    <!-- HERO -->
+    <!-- ================================================= -->
+    <section class="hero">
+
+        <h2>Full Stack Developer 🚀</h2>
+
+        <p>
+            Desarrollo aplicaciones web completas con backend robusto,
+            seguridad y experiencia de usuario moderna.
+        </p>
+
+        <div class="buttons">
+
+            <!-- GitHub -->
+            <a href="https://github.com/carolinamendezsoto-design" target="_blank" class="btn">
+                GitHub
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/carolina-m%C3%A9ndez-soto-551328301/" target="_blank" class="btn btn-outline">
+                LinkedIn
+            </a>
+
+            <!-- CV -->
+            <a href="assets/cv-carolina-mendez.pdf" target="_blank" class="btn">
+                Ver CV
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- ABOUT -->
+    <!-- ================================================= -->
+    <section id="about" class="section">
+
+        <h2>Sobre mí</h2>
+
+        <p>
+            Desarrolladora Full Stack especializada en JavaScript, Node.js y bases de datos relacionales.
+            Experiencia en desarrollo de APIs REST con autenticación JWT y control de roles.
+        </p>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- STACK -->
+    <!-- ================================================= -->
+    <section id="skills" class="section">
+
+        <h2>Stack Tecnológico</h2>
+
+        <div class="skills-container">
+
+            <div>
+                <h3>Frontend</h3>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <div>
+                <h3>Backend</h3>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>JWT</span>
+            </div>
+
+            <div>
+                <h3>Base de Datos</h3>
+                <span>PostgreSQL</span>
+                <span>SQL Server</span>
+                <span>Sequelize</span>
+            </div>
+
+            <div>
+                <h3>Herramientas</h3>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Postman</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- PROYECTOS -->
+    <!-- ================================================= -->
+    <section id="projects" class="section">
+
+        <h2>Proyectos</h2>
+
+        <div class="project-card">
+
+            <h3>🐾 Huellitas de Amor</h3>
+
+            <p>
+                Plataforma fullstack de adopción de mascotas con arquitectura backend robusta,
+                autenticación y sistema de roles.
+            </p>
+
+            <p><strong>Tecnologías:</strong> Node.js, Express, PostgreSQL</p>
+
+            <ul>
+                <li>✔ API REST</li>
+                <li>✔ JWT</li>
+                <li>✔ Roles</li>
+                <li>✔ CRUD completo</li>
+            </ul>
+
+            <!-- BOTONES CORRECTOS -->
+            <div class="buttons">
+
+                <!-- 🔥 ESTE ES EL IMPORTANTE (REPO MÓDULO 8) -->
+                <a 
+                    href="https://github.com/carolinamendezsoto-design/Modulo-8" 
+                    target="_blank" 
+                    class="btn"
+                >
+                    Ver código (Módulo 8)
+                </a>
+
+                <!-- DEMO (SIN ROMPER UX) -->
+                <button class="btn btn-outline" onclick="mostrarDemoInfo()">
+                    Ver demo
+                </button>
+
+            </div>
+
+            <p style="margin-top:10px; font-size:14px; opacity:0.7;">
+                Backend funcional en entorno local y preparado para deploy
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- API -->
+    <!-- ================================================= -->
+    <section id="api" class="section">
+
+        <h2>🐾 Datos desde mi API</h2>
+
+        <div id="mascotas-container">
+            <p>Cargando datos...</p>
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- REPOS -->
+    <!-- ================================================= -->
+    <section id="repos" class="section">
+
+        <h2>📂 Repositorios</h2>
+
+        <div id="repos-container"></div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- CV -->
+    <!-- ================================================= -->
+    <section id="cv" class="section">
+
+        <h2>📄 Currículum</h2>
+
+        <div class="cv-container">
+
+            <iframe src="assets/cv-carolina-mendez.pdf"></iframe>
+
+            <div class="buttons">
+                <a href="assets/cv-carolina-mendez.pdf" target="_blank" class="btn">
+                    Abrir CV
+                </a>
+                <a href="assets/cv-carolina-mendez.pdf" download class="btn btn-outline">
+                    Descargar CV
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- CONTACTO -->
+    <!-- ================================================= -->
+    <section id="contact" class="section">
+
+        <h2>Contacto</h2>
+
+        <p>Email: carolina.mendez.soto@gmail.com</p>
+        <p>Tel: +56 9 3437 6281</p>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+    <footer>
+        <p>© 2026 Carolina Méndez | Full Stack Developer</p>
+    </footer>
+
+    <!-- ================= JS ================= -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

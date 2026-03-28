@@ -1,0 +1,220 @@
+/* ========================================================= */
+/* RESET GLOBAL */
+/* ========================================================= */
+
+/* Quitamos márgenes por defecto */
+* {
+    margin: 0; /* elimina margen */
+    padding: 0; /* elimina padding */
+    box-sizing: border-box; /* mejora cálculo de tamaños */
+}
+
+
+/* ========================================================= */
+/* BODY - FONDO DESLUMBRANTE */
+/* ========================================================= */
+
+body {
+    font-family: 'Poppins', sans-serif; /* fuente moderna */
+    color: #ffffff; /* texto blanco */
+
+    /* Fondo con imagen + overlay oscuro */
+    background:
+        linear-gradient(rgba(10, 10, 25, 0.85), rgba(10, 10, 25, 0.9)), /* capa oscura */
+        url("../assets/bg.jpg") no-repeat center center/cover; /* imagen fondo */
+
+    min-height: 100vh; /* ocupa toda la pantalla */
+}
+
+
+/* ========================================================= */
+/* EFECTO DE LUZ (PRO EXTRA) */
+/* ========================================================= */
+
+body::before {
+    content: ""; /* necesario para pseudo-elemento */
+    position: fixed; /* fijo en pantalla */
+    width: 100%; /* ancho total */
+    height: 100%; /* alto total */
+
+    /* degradado radial suave */
+    background: radial-gradient(circle at top, rgba(99,102,241,0.2), transparent 60%);
+
+    z-index: -1; /* queda detrás */
+}
+
+
+/* ========================================================= */
+/* NAVBAR */
+/* ========================================================= */
+
+.navbar {
+    display: flex; /* usamos flexbox */
+    justify-content: space-between; /* separa elementos */
+    align-items: center; /* centra vertical */
+
+    padding: 20px 40px; /* espacio interno */
+
+    /* efecto vidrio */
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.1); /* línea inferior */
+}
+
+
+/* Links navbar */
+.navbar a {
+    color: #ddd; /* gris claro */
+    margin-left: 20px; /* separación */
+    text-decoration: none; /* sin subrayado */
+    transition: 0.3s; /* animación */
+}
+
+
+/* Hover navbar */
+.navbar a:hover {
+    color: #a78bfa; /* color violeta */
+}
+
+
+/* ========================================================= */
+/* HERO */
+/* ========================================================= */
+
+.hero {
+    text-align: center; /* centrado */
+    padding: 120px 20px; /* espacio */
+}
+
+
+/* Título principal */
+.hero h2 {
+    font-size: 48px; /* tamaño grande */
+    margin-bottom: 15px; /* espacio abajo */
+}
+
+
+/* Texto */
+.hero p {
+    opacity: 0.8; /* suaviza texto */
+}
+
+
+/* ========================================================= */
+/* BOTONES */
+/* ========================================================= */
+
+.btn {
+    padding: 12px 24px; /* tamaño */
+    background: linear-gradient(135deg, #6366f1, #8b5cf6); /* degradado */
+    border-radius: 12px; /* bordes */
+    color: white; /* texto */
+    text-decoration: none; /* sin subrayado */
+    margin: 8px; /* separación */
+    display: inline-block; /* comportamiento */
+    transition: 0.3s; /* animación */
+}
+
+
+/* Hover botón */
+.btn:hover {
+    transform: translateY(-3px); /* levanta */
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.5); /* sombra */
+}
+
+
+/* Botón outline */
+.btn-outline {
+    background: transparent; /* sin fondo */
+    border: 1px solid #a78bfa; /* borde */
+}
+
+
+/* ========================================================= */
+/* SECCIONES */
+/* ========================================================= */
+
+.section {
+    padding: 80px 20px; /* espacio */
+    max-width: 1100px; /* ancho máximo */
+    margin: auto; /* centrado */
+}
+
+
+/* ========================================================= */
+/* GRID (skills, repos, mascotas) */
+/* ========================================================= */
+
+.skills-container,
+#repos-container,
+#mascotas-container {
+    display: grid; /* grid */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive */
+    gap: 20px; /* separación */
+}
+
+
+/* ========================================================= */
+/* CARDS (GLASS EFFECT) */
+/* ========================================================= */
+
+.project-card,
+.skills-container div {
+
+    background: rgba(255, 255, 255, 0.06); /* fondo translúcido */
+
+    backdrop-filter: blur(14px); /* efecto vidrio */
+
+    border: 1px solid rgba(255,255,255,0.1); /* borde sutil */
+
+    padding: 25px; /* espacio interno */
+
+    border-radius: 18px; /* bordes suaves */
+
+    transition: 0.3s; /* animación */
+}
+
+
+/* Hover cards */
+.project-card:hover,
+.skills-container div:hover {
+    transform: translateY(-5px); /* levanta */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4); /* sombra */
+}
+
+
+/* ========================================================= */
+/* IMÁGENES EN CARDS */
+/* ========================================================= */
+
+.project-card img {
+    width: 100%; /* ocupa todo el ancho */
+    height: 200px; /* altura fija */
+    object-fit: cover; /* recorta sin deformar */
+    border-radius: 12px; /* bordes */
+    margin-bottom: 10px; /* separación */
+}
+
+
+/* ========================================================= */
+/* CV */
+/* ========================================================= */
+
+iframe {
+    width: 100%; /* ancho completo */
+    height: 500px; /* altura */
+    border-radius: 16px; /* bordes */
+    border: none; /* sin borde */
+}
+
+
+/* ========================================================= */
+/* FOOTER */
+/* ========================================================= */
+
+footer {
+    text-align: center; /* centrado */
+    padding: 30px; /* espacio */
+    opacity: 0.6; /* transparencia */
+}
